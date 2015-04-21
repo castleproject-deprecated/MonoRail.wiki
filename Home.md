@@ -1,4 +1,4 @@
-<img style="float: right" src="http://www.castleproject.org/img/castle-logo.png">
+<img align="right" src="http://www.castleproject.org/img/castle-logo.png">
 
 MonoRail is an MVC framework inspired by ActionPack, a paradigm shift to simplicity. Current version is 2.0, released in January 2010.
 
