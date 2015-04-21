@@ -88,4 +88,4 @@ The following sample prevents access to the source of NVelocity view files with 
 The new httpHandler must specify the the extension of the files you do not want to be acessible in the `path` attribute and the fully qualified name of the `HttpForbiddenHandler` in the `type` attribute.
 
 ## Configuring MonoRail
-MonoRail can be configured using [XML configuration|XML Configuration] in the web.config of your application as the simple example earlier in this topic illustrates, [[programatically|Programmatic Configuration]] or using a combination of the two approaches.  When both XML and programmatic configuration are used together, the XML configuration will be loaded first and can then be supplemented or overridden in code.
+MonoRail can be configured using [[XML configuration|XML Configuration]] in the web.config of your application as the simple example earlier in this topic illustrates, [[programatically|Programmatic Configuration]] or using a combination of the two approaches.  When both XML and programmatic configuration are used together, the XML configuration will be loaded first and can then be supplemented or overridden in code.
