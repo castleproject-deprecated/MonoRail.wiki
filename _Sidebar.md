@@ -29,4 +29,6 @@
 1. [[Sending Email]]
 1. [[Unit Testing]]
 1. [[Integrations]]
+  * [[ActiveRecord Integration]]
+  * [[Windsor Container Integration]]
 1. [[Advanced Topics]]
