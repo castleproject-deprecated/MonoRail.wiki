@@ -2,7 +2,7 @@ Layouts allow you to template your site by specifying common html and controls, 
 
 Layouts are just standard views, but they need to be created in a folder named `layouts`, notice that it is plural. The `layouts` folder needs to be directly under your `views` root directory.
 
-**Same extension:** Note that the extension for the layout files need to match whatever view engine you are using, such as `.aspx`. ASP.NET users that are tempted to use the master page model and use `.master` will be sadly disappointed with a '`resource cannot be found`' error.
+**Same extension:** Note that the extension for the layout files need to match whatever view engine you are using, such as `.aspx`. ASP.NET users that are tempted to use the master page model and use `.master` will be sadly disappointed with a "resource cannot be found" error.
 
 ## Using Layouts
 You can associate a layout with a controller or with an action using the `LayoutAttribute`. For example:
