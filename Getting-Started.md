@@ -48,7 +48,7 @@ The next step is to create the following folders on the project. Again, this is 
 To configure the application additional information needs to be added to the web.config file; you must register the MonoRail configuration handler, the MonoRail configuration section, an HTTP handler and an HTTP module. Each of these will be discussed further below.
 
 First, add the MonoRail configuration handler:
-```
+```xml
 <configuration>
   <configSections>
     <section 
@@ -59,7 +59,7 @@ First, add the MonoRail configuration handler:
 ```
 
 Next add the `<monorail>` configuration section:
-```
+```xml
   ...
   <monorail>
     <controllers>
@@ -78,7 +78,7 @@ It should be noted at this point that we have chosen the NVelocity view engine f
 
 Next we will add a couple of HTTP Handlers under the `<httpHandlers>` node in the `<system.web>` section of the `web.config`.
 
-```
+```xml
   ...
   <system.web>
     <httpHandlers>
@@ -100,7 +100,7 @@ The second handler is present as a security consideration. It is important to be
 
 Finally you need to register the MonoRail HTTP module that handles incoming requests into the `<httpModules>` node, which is also found in the `<system.web>` section:
 
-```
+```xml
     ...
     <httpModules>
       <add 
