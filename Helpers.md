@@ -20,9 +20,9 @@ A helper is just an ordinary class. It might optionally extend `AbstractHelper` 
 ```csharp
 public class MyHelper
 {
-    public String BuildUserLink(User user)
+    public string BuildUserLink(User user)
     {
-        return String.Format("<a href='/users/showuser.rails?id={0}'>{1}</a>", 
+        return string.Format("<a href='/users/showuser.rails?id={0}'>{1}</a>", 
             user.Id, user.Name);  
     }
 }
