@@ -16,7 +16,7 @@ Before beginning you will need a copy of the MonoRail binaries and dependencies 
 Also, during the course of this chapter will be using a database. For simplicity's sake all discussion surrounding database configuration will refer to MSSQL Server 2000 however if you prefer to use another database you can select any other database supported by NHibernate and will find very little deviation from the text in this chapter.
 
 ## Creating the Project Skeleton
-As mentioned in the [Introduction], MonoRail tends to favour convention over configuration and when creating a project structure we encourage you to use a project structure similar to the following to remain in line with these conventions.
+As mentioned in the [[Introduction]], MonoRail tends to favour convention over configuration and when creating a project structure we encourage you to use a project structure similar to the following to remain in line with these conventions.
 
 ![](images/gs_folders.png)
 
@@ -573,4 +573,4 @@ Now if you visit `/contact/contactform.castle` in your browser you should be abl
 
 ## See Also
 ### Integrating with ActiveRecord
-In addition to this getting started guide you may want to look [Integrating with ActiveRecord] for a slightly more advanced getting started topic introducing data persistence with [ActiveRecord](https://github.com/castleproject/ActiveRecord).
+In addition to this getting started guide you may want to look [[Integrating with ActiveRecord]] for a slightly more advanced getting started topic introducing data persistence with [ActiveRecord](https://github.com/castleproject/ActiveRecord).
