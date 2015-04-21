@@ -1,3 +1,5 @@
+[[Home]]
+
 1. [[Introduction]]
 1. [[Getting Started]]
 1. [[Installation]]
