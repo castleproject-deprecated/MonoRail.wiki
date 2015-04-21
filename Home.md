@@ -12,7 +12,3 @@ MonoRail can be extended in several directions, so it is easier to reuse pieces 
 
 ## Getting Started
 Our MonoRail [Getting Started] guide is the best source of information for newcomers. You will be acquainted with the project and how to use it in small steps. After that you can always consult the documentation for more in-depth information.
-
-## Resources
-* [FAQ]
-* [Roadmap]
