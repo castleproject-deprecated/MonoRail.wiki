@@ -16,26 +16,3 @@ Our MonoRail [Getting Started] guide is the best source of information for newco
 ## Resources
 * [FAQ]
 * [Roadmap]
-
-## Documentation
-The MonoRail documentation is quite extensive; following are the main sections in which you are likely to be interested.
-
-* [Introduction]
-* [Getting Started]
-* [Installation]
-* [Configuration]
-* [Controllers]
-* [Views]
-* [View Engines]
-* [Layouts]
-* [Rescues]
-* [View Components]
-* [Filters]
-* [Helpers]
-* [Authentication and Authorization]
-* [Resources and Localization]
-* [Validation Support]
-* [Sending Email]
-* [Unit Testing]
-* [Integrations]
-* [Advanced Topics]
