@@ -29,7 +29,7 @@ Create an `ASP.NET Web Application` project in Visual Studio. Name the new proje
 To make the new project into a MonoRail application you will need to add references to the MonoRail assemblies. For the purposes of our sample application the assemblies listed below will be required.
 
 Assembly | Description
----------|------|----
+---------|------------
 `Castle.MonoRail.Framework.dll` | Contains the classes that make up the core of the MonoRail framework.
 `Castle.MonoRail.Framework.Views.NVelocity.dll` | Defines an NVelocity view engine plugin that will be used for handling views. This will in turn use the NVelocity rendering engine.
 `Castle.Components.Validator.dll` | Provides a lightweight validation infrastructure created by Castle.
