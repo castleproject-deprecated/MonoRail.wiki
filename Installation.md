@@ -44,7 +44,7 @@ In most systems the path will be something like `C:\WINDOWS\Microsoft.NET\Framew
 
 * Click the `OK` button to save the new application mapping, then click `OK` to close the `Application Configuration` dialog and click `OK` one more time to close the website properties dialog.
 
-**Windows XP Pro users:** If your OK button is disabled even if you have Administrator rights it may be because the {{Executable}} field contains a relative path.  To correct this try clicking in the `Executable` field which will expand the relative path to the dll into a full path and will enable the OK button.
+**Windows XP Pro users:** If your OK button is disabled even if you have Administrator rights it may be because the `Executable` field contains a relative path.  To correct this try clicking in the `Executable` field which will expand the relative path to the dll into a full path and will enable the OK button.
 
 ## Using Cassini
 [Cassini](http://www.asp.net/Projects/Cassini/Download/Default.aspx?tabindex=0&tabid=1) is the easiest way to run the application as it requires nothing to be configured. It is suitable for development. You can run it from VS.Net and then be able to debug your application easily.
@@ -89,7 +89,7 @@ If you build `mod_mono` from sources, file `mod_mono.conf` will be installed at 
 ln -s /etc/apache2/mond_mono.conf /etc/apache2/mods-enabled/
 ```
 
-Place the configuration above on `/etc/apache2/sites-enabled/default` and change "`Location`" for "`Directory`" if your website lives in filesystem ([see here](http://httpd.apache.org/docs/2.2/mod/core.html#location)}}). `/etc/apache2/sites-enabled/default`:
+Place the configuration above on `/etc/apache2/sites-enabled/default` and change "`Location`" for "`Directory`" if your website lives in filesystem ([see here](http://httpd.apache.org/docs/2.2/mod/core.html#location)). `/etc/apache2/sites-enabled/default`:
 
 ```
 AddHandler mono .rails .aspx .ashx .asmx .ascx .asax .config .ascx
