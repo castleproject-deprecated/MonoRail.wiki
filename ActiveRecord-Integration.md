@@ -390,7 +390,7 @@ http://localhost/blogs/list.rails
 ### List
 The image below is the default list rendered if you have used the stylesheet and layout mentioned before:
 
-![](images/scaffolding_list.png]
+![](images/scaffolding_list.png)
 
 If you want to supply your own view, add a file name `list<typename>.vm` on the view folder for the controller. The following data will be available to your view on the `PropertyBag`:
 * items: a paginated list of items
@@ -401,7 +401,7 @@ If you want to supply your own view, add a file name `list<typename>.vm` on the 
 ### Add
 The image below is the default new entry page rendered if you have used the stylesheet and layout mentioned before:
 
-![](images/scaffolding_new.png]
+![](images/scaffolding_new.png)
 
 If you want to supply your own view, add a file name `new<typename>.vm` on the view folder for the controller. The following data will be available to your view on the `PropertyBag`:
 * instance: A newly created instance of the target type
@@ -410,7 +410,7 @@ If you want to supply your own view, add a file name `new<typename>.vm` on the v
 ### Edit
 The image below is the default edit entry page rendered if you have used the stylesheet and layout mentioned before:
 
-![](images/scaffolding_edit.png]
+![](images/scaffolding_edit.png)
 
 If you want to supply your own view, add a file named `edit<typename>.vm` on the view folder for the controller. The following data will be available to your view on the `PropertyBag`:
 * instance: A newly created instance of the target type
@@ -425,4 +425,4 @@ The default rendered page will ask for confirmation on the removal. If you want 
 ### Complex Models
 Complex models should be supported. For example, the following is a page rendered for a `Person` type that uses inheritance and nested types (what NHibernate calls Components):
 
-![](images/scaffolding_complex.png]
+![](images/scaffolding_complex.png)
