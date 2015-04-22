@@ -46,7 +46,7 @@ public class MemberController : Controller
 Now it is just a matter of using the helper by its name:
 
 ```
-#foreach ($user in $users)
+#foreach($user in $users)
   $MyHelper.BuildUserLink(${user})
 #end
 ```
