@@ -36,6 +36,7 @@
 1. [[Advanced Topics]]
   * [[Security]]
   * [[Routing]]
+  * [[Legacy Routing]]
   * [[Transformation Filters]]
   * [[Dynamic Actions]]
   * [[Scaffolding]]
