@@ -39,9 +39,9 @@
   * [[Security]]
   * [[Routing]]
   * [[Transformation Filters]]
-  * Dynamic Actions
+  * [[Dynamic Actions]]
   * [[Scaffolding]]
-  * Extensions
+  * [[Extensions]]
   * [[Service Architecture]]
   * [[Custom Bindable Parameters]]
   * [[Using Resources to Store Views]]
