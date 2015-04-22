@@ -270,4 +270,4 @@ xhtml | Whether or not the view engine enforces XHTML compliance or not. Valid v
 
 Valid values for the `xhtml` attribute are `true` and `false` and the default value if the attribute is omitted is `false`.
 
-**Additional Information:** For further information on view engines see the [View-Engines-Introduction|View Engines] section of this documentation.
+**Additional Information:** For further information on view engines see the [[View Engines]] section of this documentation.
