@@ -265,7 +265,7 @@ In addition, the `<viewEngines>` element expects one or more child `<add>` eleme
 
 Attribute | Description
 ----------|------------
-type | The fully qualified type name of a type that implements the {{IViewEngine}} interface.
+type | The fully qualified type name of a type that implements the `IViewEngine` interface.
 xhtml | Whether or not the view engine enforces XHTML compliance or not. Valid values are "true" and "false".
 
 Valid values for the `xhtml` attribute are `true` and `false` and the default value if the attribute is omitted is `false`.
