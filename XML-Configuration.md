@@ -1,4 +1,3 @@
-## Overview
 This topic provides detailed information on configuring MonoRail using XML in the web.config file.  Using this approach assumes that ASP.NET has already been configured as per the [[configuration overview|Configuration]].  An alternative approach to configuration that can also be used in conjunction with the XML configuration detailed in this topic is [[programmatic configuration|Programmatic Configuration]].
 
 ## Adding the Configuration Section Handler
