@@ -43,7 +43,7 @@
   * Dynamic Actions
   * [[Scaffolding]]
   * Extensions
-  * Service Architecture
+  * [[Service Architecture]]
   * [[Custom Bindable Parameters]]
   * [[Using Resources to Store Views]]
   * [[Logging]]
