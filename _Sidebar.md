@@ -46,4 +46,4 @@
   * Service Architecture
   * Custom Bindable Parameters
   * Using Resources to Store Views
-  * Logging
+  * [[Logging]]
