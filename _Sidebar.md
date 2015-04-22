@@ -8,7 +8,7 @@
   * [[XML Configuration]]
   * [[Programmatic Configuration]]
 1. [[Controllers]]
-  * [Data Binding]]
+  * [[Data Binding]]
   * [[Wizards]]
 1. [[Views]]
 1. [[View Engines]]
@@ -45,5 +45,5 @@
   * Extensions
   * Service Architecture
   * [[Custom Bindable Parameters]]
-  * Using Resources to Store Views
+  * [[Using Resources to Store Views]]
   * [[Logging]]
