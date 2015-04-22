@@ -8,6 +8,7 @@
   * [[XML Configuration]]
   * [[Programmatic Configuration]]
 1. [[Controllers]]
+  * [[Wizards]]
 1. [[Views]]
 1. [[View Engines]]
   * [[NVelocity]]
