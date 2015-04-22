@@ -41,7 +41,7 @@
   * Caching Support
   * Transformation Filters
   * Dynamic Actions
-  * Scaffolding
+  * [[Scaffolding]]
   * Extensions
   * Service Architecture
   * Custom Bindable Parameters
