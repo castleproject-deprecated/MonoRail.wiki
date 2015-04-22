@@ -1,4 +1,3 @@
-## Introduction
 Castle MonoRail greatly simplifies web development. The Getting Started chapter is going to show you how common tasks are handled and how MonoRail performs most of the repetitive work in web development on your behalf.
 
 Among other things you will learn:
