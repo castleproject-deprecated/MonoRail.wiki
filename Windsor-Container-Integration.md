@@ -83,7 +83,3 @@ else
     base.MethodName(...method call arguments...);
 }
 ```
-
-## Related Pages
-* [MonoRail.ContainerIntegration-ImplementationInstructions|Implementing another container integration]
-* [MonoRail.ContainerIntegration-Windsor-Benefits|benefits of using Windsor integration (or any other container)]
