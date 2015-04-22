@@ -21,7 +21,7 @@ This section handler specifies that configuration for MonoRail should be taken f
 
 **Section Handlers:** For further information on registering section handlers in your web.config file please see the [Microsoft documentation on the subject](http://msdn.microsoft.com/en-us/library/w7w4sb0w.aspx).
 
-Once the handler is registered the `<monorail>` element should be added under the root `<configuration>` node of the application's web.config. For a full schema that details all available elements and attributes supported by the `<monorail>` element see the [[XML Configuration Schema Definition]]. In addition you may find a [[sample of a complete XML||XML Configuration Sample]] informative.
+Once the handler is registered the `<monorail>` element should be added under the root `<configuration>` node of the application's web.config. For a full schema that details all available elements and attributes supported by the `<monorail>` element see the [[XML Configuration Schema]]. In addition you may find a [[sample of a complete XML||XML Configuration Sample]] informative.
 
 **XML Intellisense:** Intellisense can be exposed in Visual Studio by registering the XSD into the Schemas folder and adding the `xmlns="urn:castle-monorail-configuration-2.0"` attribute to the `<monorail>` node in your configuration.
 
