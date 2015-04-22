@@ -34,7 +34,7 @@
 1. [[Unit Testing]]
 1. [[Integrations]]
   * [[ActiveRecord Integration]]
-  * [[Windsor Container Integration]]
+  * [[Windsor Integration]]
 1. [[Advanced Topics]]
   * [[Security]]
   * [[Routing]]
