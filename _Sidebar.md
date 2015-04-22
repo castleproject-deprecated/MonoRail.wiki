@@ -37,8 +37,7 @@
   * [[Windsor Container Integration]]
 1. [[Advanced Topics]]
   * [[Security]]
-  * Routing
-  * Caching Support
+  * [[Routing]]
   * [[Transformation Filters]]
   * Dynamic Actions
   * [[Scaffolding]]
