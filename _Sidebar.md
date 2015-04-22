@@ -2,6 +2,7 @@
 
 1. [[Introduction]]
 1. [[Getting Started]]
+  * [[Getting Started with ActiveRecord Integration]]
 1. [[Installation]]
 1. [[Configuration]]
   * [[XML Configuration]]
