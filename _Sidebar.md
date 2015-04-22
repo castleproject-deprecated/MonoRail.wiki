@@ -18,6 +18,7 @@
 1. [[Layouts]]
 1. [[Rescues]]
 1. [[View Components]]
+  * [[Builtin View Components]]
 1. [[Filters]]
 1. [[Helpers]]
   * [[FormHelper]]
