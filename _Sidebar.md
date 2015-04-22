@@ -47,4 +47,3 @@
   * [[Custom Bindable Parameters]]
   * [[Using Resources to Store Views]]
   * [[Logging]]
-1. [[Release Notes]]
