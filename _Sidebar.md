@@ -29,8 +29,6 @@
   * [[PaginationHelper]]
 1. [[Authentication and Authorization]]
 1. [[Resources and Localization]]
-1. [[Validation Support]]
-1. [[Sending Email]]
 1. [[Unit Testing]]
 1. [[Integrations]]
   * [[ActiveRecord Integration]]
