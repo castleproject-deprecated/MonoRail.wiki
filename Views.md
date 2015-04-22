@@ -39,7 +39,7 @@ public class CustomerController : Controller
 
 The code above will select a view file located at `views\customer\welcome`.
 
-**View processing:** The view is not processed when RenderView is invoked. It just selects the view. The view process happens after the action method returns.
+:warning: **View processing:** The view is not processed when RenderView is invoked. It just selects the view. The view process happens after the action method returns.
 
 ## Passing Values to a View
 ### The PropertyBag
