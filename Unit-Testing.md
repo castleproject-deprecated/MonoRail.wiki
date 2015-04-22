@@ -1,6 +1,6 @@
 Previously, MonoRail used the ASP.NET infrastructure to run a web site and run tests against it. This worked for simple scenarios but didn't scale well or allow access to all aspects of the `RailsEngineContext`.
 
-During RC2, `BaseControllerTest` was added to the trunk. `BaseControllerTest exposed all of the properties of the MonoRail pipeline so that you can now inspect values as if running in a web context. This allowed us to mock the `RailsEngineContext and inject mocks into the pipeline.
+During RC2, `BaseControllerTest` was added to the trunk. `BaseControllerTest` exposed all of the properties of the MonoRail pipeline so that you can now inspect values as if running in a web context. This allowed us to mock the `RailsEngineContext` and inject mocks into the pipeline.
 
 ## The TestSupport Assembly
 `Castle.MonoRail.TestSupport` was created to enable easy testing of MonoRail projects. Classes in this namespace are for performing tests on MonoRail Controllers. It exposes the `PropertyBag`, `Flash` and `Session` dictionaries so you can write assertions for their contents. You also have access to `MockRailsEngineContext` via the `Context` property to insert values to be used during the Controller execution.
