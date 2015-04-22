@@ -1,7 +1,3 @@
-{| style="margin-right:1em;position:relative;z-index: 1;" align="right"
- | {TOC}
- |}
-
 ## 2.0
 Version 2.0 marks the first official release of MonoRail.  The decision to use version 2 rather than version 1 was due to the significant changes and delay between the release of Release Candidate 3 and this revision.
 
