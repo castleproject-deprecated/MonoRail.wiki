@@ -44,6 +44,6 @@
   * [[Scaffolding]]
   * Extensions
   * Service Architecture
-  * Custom Bindable Parameters
+  * [[Custom Bindable Parameters]]
   * Using Resources to Store Views
   * [[Logging]]
