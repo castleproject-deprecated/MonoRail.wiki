@@ -278,4 +278,4 @@ The following is a screenshot of three view components in use:
 ![](images/viewcomponents_ss.png)
 
 ## Built-In View Components
-MonoRail comes with a collection of built in view components; further information on them can be found in [[Built in View Components]].
+MonoRail comes with a collection of built in view components.
