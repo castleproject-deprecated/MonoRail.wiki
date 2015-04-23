@@ -35,7 +35,7 @@
 1. [[Integrations]]
   * [[ActiveRecord Integration]]
   * [[Windsor Integration]]
-1. [[Advanced Topics]]
+1. Advanced Topics
   * [[Security]]
   * [[Routing]]
   * [[Legacy Routing]]
