@@ -11,7 +11,6 @@ MonoRail comes with a collection of built in view components.
 * AuthenticatedContent
 * ChildContentComponent
 * UpdatePage and UpdatePageTag
-* Validator
 
 ## Creating a View Component
 A ViewComponent is a class that extends the `ViewComponent` abstract class. Three methods can be optionally overriden to customize its behavior:
