@@ -10,6 +10,7 @@
   * [[Programmatic Configuration]]
 1. [[Controllers]]
   * [[Data Binding]]
+  * [[Validation]]
   * [[AJAX and JSON]]
   * [[Wizards]]
 1. [[Views]]
