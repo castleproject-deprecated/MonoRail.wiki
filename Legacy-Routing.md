@@ -1,4 +1,4 @@
-**This style of Routing has been superseded in favor of our [[new Routing engine|Routing].**
+**This style of Routing has been superseded in favor of our [[new Routing engine|Routing]].**
 
 MonoRail supports simple URL rewrites based on regular expressions. However, to use it for nicer URLs you must allow the ASP.NET ISAPI to handle all file extensions, which has a performance penalty.
 
