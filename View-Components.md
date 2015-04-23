@@ -2,6 +2,17 @@ It is very common to have a portion of UI content that is reused amongst pages. 
 
 A `ViewComponent` is a class that resembles the controller functionality. It might use views and send data to the view. It also supports inner sections and parameters.
 
+## Built-In View Components
+MonoRail comes with a collection of built in view components.
+* [[CaptureFor]]
+* [[SecurityComponent]]
+* [[DiggStylePagination]]
+* ColumnRenderer
+* AuthenticatedContent
+* ChildContentComponent
+* UpdatePage and UpdatePageTag
+* Validator
+
 ## Creating a View Component
 A ViewComponent is a class that extends the `ViewComponent` abstract class. Three methods can be optionally overriden to customize its behavior:
 * `Render`: selects the view or uses another approach to render the component content
@@ -276,6 +287,3 @@ public override bool SupportsSection(string name)
 The following is a screenshot of three view components in use:
 
 ![](images/viewcomponents_ss.png)
-
-## Built-In View Components
-MonoRail comes with a collection of built in view components.
