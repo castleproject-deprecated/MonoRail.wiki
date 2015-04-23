@@ -572,4 +572,4 @@ Now if you visit `/contact/contactform.castle` in your browser you should be abl
 
 ## See Also
 ### Integrating with ActiveRecord
-In addition to this getting started guide you may want to look [[Integrating with ActiveRecord]] for a slightly more advanced getting started topic introducing data persistence with [ActiveRecord](https://github.com/castleproject/ActiveRecord).
+In addition to this getting started guide you may want to look [[Getting Started with ActiveRecord]] for a slightly more advanced getting started topic introducing data persistence with [ActiveRecord](https://github.com/castleproject/ActiveRecord).
